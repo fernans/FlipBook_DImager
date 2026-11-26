@@ -1,0 +1,26 @@
+<general reset="180" resetpage="1" />
+<!-- reset=segundos (3min*60=180) sin actividad para ir a pagina resetpage -->
+
+<nadie url="media/nadie.jpg" time="3" />
+<!-- imagen cuando no hay nadie delante, y tiempo para quitarla cuando se detecte a alguien -->
+
+<source url="media/01.jpg" />
+<source url="media/02.jpg" />
+<source url="media/video1.mov" />
+<source url="media/03.jpg" />
+<source url="media/04.jpg" />
+<source url="media/05.jpg" />
+<source url="media/06.jpg" />
+<source url="media/07.jpg" />
+<source url="media/08.jpg" />
+<source url="media/09.jpg" />
+<source url="media/10.jpg" />
+<source url="media/11.jpg" />
+<source url="media/12.jpg" />
+<source url="media/13.jpg" />
+<source url="media/14.jpg" />
+<source url="media/15.jpg" />
+<source url="media/16.jpg" />
+<source url="media/17.jpg" />
+<source url="media/18.jpg" />
+<source url="media/19.jpg" />

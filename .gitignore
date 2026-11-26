@@ -1,0 +1,24 @@
+# Copies of other cubensis projects kept on disk but not published
+refs/DImager-TextosCabeza/
+refs/FotosHaz/
+refs/FotosHaz_Channel_FlipBook/
+Copia de */
+Backup_old/
+
+# Keygens, cracks and serial generators
+Registro_KeyGen.exe
+keygen*.exe
+*crack*.exe
+*serial*.exe
+
+# Runtime logs and temporary/build artifacts
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+.vs/
+.idea/
+*.swp
+*.user

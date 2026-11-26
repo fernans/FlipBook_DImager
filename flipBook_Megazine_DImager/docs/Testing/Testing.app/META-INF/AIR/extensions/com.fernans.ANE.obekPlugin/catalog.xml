@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding ="utf-8"?>
+<swc xmlns="http://www.adobe.com/flash/swccatalog/9">
+  <versions>
+    <swc version="1.2" />
+    <flex version="4.6.0" build="23201" minimumSupportedVersion="3.0.0" />
+  </versions>
+  <features>
+    <feature-script-deps />
+    <feature-files />
+  </features>
+  <libraries>
+    <library path="library.swf">
+      <script name="_d85316c8c13f23d732ae728b2376f3dc790a6ac15e99b38c07d1103114f6e130_flash_display_Sprite" mod="1368548996746" signatureChecksum="2120972535" >
+        <def id="_d85316c8c13f23d732ae728b2376f3dc790a6ac15e99b38c07d1103114f6e130_flash_display_Sprite" /> 
+        <dep id="flash.system:Security" type="e" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="flash.display:Sprite" type="i" /> 
+      </script>
+      <script name="com/fernans/ANE/obekPlugin/obekPlugin" mod="1368548996391" signatureChecksum="1654792308" >
+        <def id="com.fernans.ANE.obekPlugin:obekPlugin" /> 
+        <dep id="flash.display:BitmapData" type="e" /> 
+        <dep id="flash.external:ExtensionContext" type="e" /> 
+        <dep id="flash.events:IEventDispatcher" type="s" /> 
+        <dep id="flash.display:BitmapData" type="s" /> 
+        <dep id="flash.external:ExtensionContext" type="s" /> 
+        <dep id="AS3" type="n" /> 
+        <dep id="flash.events:EventDispatcher" type="i" /> 
+      </script>
+      <digests>
+        <digest type="SHA-256" signed="false" value="c1a11fae0e7dd4bf7b357023f4cec0b5568223b5afb9a11da2840de7dd080b9e"   />
+      </digests>
+    </library>
+  </libraries>
+  <files>
+  </files>
+</swc>

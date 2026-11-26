@@ -1,0 +1,35 @@
+ESCAPARATE
+=========
+
+App.Central : Bocadillos
+- Videos
+- Cuando detecta a alguien aparecen Bocadillos
+* Botones CATALOG+DISFRACES (pasar mano sobre el 1-2")
+* cambio de App. [soltar cam, lanzar nueva app, terminar esta]
+
+App.Catalogo
+* Refactor Catalogo Channel (libreria por xml, ajuste salida)
+* Usar plugin D-Imager (eventos left+right)
+* Boton salir (o tras X tiempo sin persona)
+(*) cambio de App. [soltar cam, lanzar nueva app, terminar esta]
+
+App.Disfraces
+* Detectar Player. (elegir elementos disfraz, aleatorios)
+* Superponer 3D
+* evento left+right. volver a elegir elementos disfraz
+* Boton foto: (pasar mano sobre el 1-2")
+* Cartel Time-to-foto (circulo llenandose en 5"), captura imagen+3D
+* Subir foto a (carpeta-local) enviar por mail. [mostrar letrero mientras se envia]
+* Boton salir (o tras X tiempo sin persona)
+(*) cambio de App. [soltar cam, lanzar nueva app, terminar esta]
+
+-----------------------------------------------------
+
+bocadillos: 2d
+  (1d:boton + 1d:cambioApp)
+catalogo: 4d
+  (2d:refact + 1d:eventos + 0d:boton + 1d:cambioApp)
+disfraces: 7d
+  (1d:base + 3d:3D + 1d:eventos + 1d:foto + 1d:mail)
+
+TOTAL: 13d (3 sem) (del 9 oct al 25 oct)

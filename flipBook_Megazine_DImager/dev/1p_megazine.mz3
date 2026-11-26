@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE book SYSTEM "http://megazine.mightypirates.de/megazine2.dtd">
+<book noasul="true" pagewidth="960" pageheight="1080" startpage="4" dragspeed="0.2" loadparallel="100" maxloaded="100" centercovers="false" autodrag="false" licensekey="8e1b030043ab786f9b77bfb214c7c0da">
+    <chapter>
+	  <page></page>
+        <page><img src="media/19.jpg"/></page>
+        <page><img src="media/19.jpg"/></page>
+        <page><img src="media/01.jpg"/></page>
+        <page><img src="media/01.jpg"/></page>
+        <page/>
+        <page><img src="media/02.jpg"/></page>
+        <page/>
+        <page><img src="media/03.jpg"/></page>
+        <page><img src="media/04.jpg"/></page>
+        <page><img src="media/04.jpg"/></page>
+        <page><img src="media/05.jpg"/></page>
+        <page><img src="media/05.jpg"/></page>
+        <page><img src="media/06.jpg"/></page>
+        <page><img src="media/06.jpg"/></page>
+        <page><img src="media/07.jpg"/></page>
+        <page><img src="media/07.jpg"/></page>
+        <page><img src="media/08.jpg"/></page>
+        <page><img src="media/08.jpg"/></page>
+        <page><img src="media/09.jpg"/></page>
+        <page><img src="media/09.jpg"/></page>
+        <page><img src="media/10.jpg"/></page>
+        <page><img src="media/10.jpg"/></page>
+        <page><img src="media/11.jpg"/></page>
+        <page><img src="media/11.jpg"/></page>
+        <page><img src="media/12.jpg"/></page>
+        <page><img src="media/12.jpg"/></page>
+        <page><img src="media/13.jpg"/></page>
+        <page><img src="media/13.jpg"/></page>
+        <page><img src="media/14.jpg"/></page>
+        <page><img src="media/14.jpg"/></page>
+        <page><img src="media/15.jpg"/></page>
+        <page><img src="media/15.jpg"/></page>
+        <page><img src="media/16.jpg"/></page>
+        <page><img src="media/16.jpg"/></page>
+        <page><img src="media/17.jpg"/></page>
+        <page><img src="media/17.jpg"/></page>
+        <page><img src="media/18.jpg"/></page>
+        <page><img src="media/18.jpg"/></page>
+        <page><img src="media/19.jpg"/></page>
+        <page><img src="media/19.jpg"/></page>
+	  <page><img src="media/01.jpg"/></page>
+        <page><img src="media/01.jpg"/></page>
+    </chapter>
+</book>

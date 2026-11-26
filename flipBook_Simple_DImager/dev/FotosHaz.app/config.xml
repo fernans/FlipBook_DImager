@@ -1,0 +1,22 @@
+<general reset="180" />
+<!-- reset=segundos (3*60=180) sin actividad para pasar a 1a pagina -->
+<source url="media/01.jpg" />
+<source url="media/02.jpg" />
+<source url="media/video.swf" />
+<source url="media/03.jpg" />
+<source url="media/04.jpg" />
+<source url="media/05.jpg" />
+<source url="media/06.jpg" />
+<source url="media/07.jpg" />
+<source url="media/08.jpg" />
+<source url="media/09.jpg" />
+<source url="media/10.jpg" />
+<source url="media/11.jpg" />
+<source url="media/12.jpg" />
+<source url="media/13.jpg" />
+<source url="media/14.jpg" />
+<source url="media/15.jpg" />
+<source url="media/16.jpg" />
+<source url="media/17.jpg" />
+<source url="media/18.jpg" />
+<source url="media/19.jpg" />
